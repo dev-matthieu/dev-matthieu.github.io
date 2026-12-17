@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV Matthieu Bart, Développeur web principal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #ccc;
+    font: 300 9.5pt/1.4 Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    display: flex;
+    width: 210mm;
+    height: 297mm;
+    margin: 10mm auto;
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .3);
+  }
+  @media print {
+    body { background: none; }
+    .page { margin: 0; box-shadow: none; }
+  }
+
+  /* Colonne gauche */
+  aside {
+    width: 72mm;
+    padding: 10mm 7mm;
+    background: linear-gradient(to bottom, #102372, #165f5d);
+    color: #eef2f8;
+  }
+  .photo {
+    display: block;
+    width: 36mm;
+    height: 36mm;
+    margin: 0 auto 5mm;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  h1 { margin: 0; color: #fff; font-size: 16pt; font-weight: 500; text-align: center; }
+  .position { margin: 1mm 0 6mm; color: #fff; font-weight: 400; text-align: center; }
+  aside h2 {
+    margin: 6mm 0 2mm;
+    padding-bottom: 1mm;
+    border-bottom: 1px solid rgba(255, 255, 255, .35);
+    color: #fff;
+    font-size: 10pt;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+  }
+  aside a { color: inherit; text-decoration: none; }
+  .contact { margin: 0; padding: 0; list-style: none; }
+  .contact li { display: flex; margin-bottom: 1mm; }
+  .contact b { flex: 0 0 16mm; color: #fff; font-weight: 500; }
+  .skills { margin: 0; }
+  .skills dt { margin-top: 2.5mm; color: #fff; font-weight: 500; }
+  .skills dd { margin: .5mm 0 0; }
+
+  /* Colonne droite */
+  main { flex: 1; padding: 10mm 9mm 8mm; }
+  main h2 {
+    margin: 0 0 3mm;
+    color: #102372;
+    font-size: 12pt;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+  }
+  main h2 ~ h2 { margin-top: 5mm; }
+  .item { margin-bottom: 3.5mm; }
+  .item h3 { margin: 0; color: #222; font-size: 10pt; font-weight: 500; }
+  .meta { color: #555; font-weight: 400; }
+  .meta i { color: #1c7a78; font-style: normal; white-space: nowrap; }
+  .item ul { margin: 1mm 0 0; padding-left: 4mm; color: #666; }
+  .item li { margin-bottom: .4mm; }
+  .item p { margin: 1mm 0 0; color: #666; }
+  .more { margin-top: 6mm; color: #555; }
+  .more a { color: #102372; font-weight: 400; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="page">
+  <aside>
+    <img class="photo" src="assets/img/cv-photo.jpg" alt="Photo de Matthieu Bart">
+    <h1>Matthieu BART</h1>
+    <p class="position">Développeur web principal (lead dev)</p>
+
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li><b>E-mail</b><a href="mailto:m.matthieu.bart@gmail.com">m.matthieu.bart@gmail.com</a></li>
+      <li><b>Tél.</b><a href="tel:+33619552746">06 19 55 27 46</a></li>
+      <li><b>Ville</b>Caen (14)</li>
+      <!-- prive -->
+      <li><b>Site</b><a href="https://dev-matthieu.github.io/">dev-matthieu.github.io</a></li>
+    </ul>
+
+    <h2>Profil</h2>
+    <p>Développeur web en agence depuis plus de 13 ans, je travaille sur des projets très différents, des applications métier aux sites WordPress, aussi bien en back qu'en front, avec une petite préférence pour le back. Depuis janvier 2026, je suis lead dev à l'agence Cardinal.</p>
+
+    <h2>Compétences</h2>
+    <dl class="skills">
+      <dt>Back</dt>
+      <dd>PHP, Symfony, API Platform, Laravel, SQL</dd>
+      <dt>Front</dt>
+      <dd>React, TypeScript, JavaScript, Twig, HTML, CSS / Sass</dd>
+      <dt>CMS</dt>
+      <dd>WordPress (Bedrock, Timber, ACF)</dd>
+      <dt>IA</dt>
+      <dd>Claude Code, création de skills et de serveurs MCP</dd>
+      <dt>Outils</dt>
+      <dd>Git, PhpStorm</dd>
+    </dl>
+  </aside>
+
+  <main>
+    <h2>Expérience professionnelle</h2>
+
+    <div class="item">
+      <h3>Développeur web principal (lead dev)</h3>
+      <div class="meta">Agence Cardinal · <i>Depuis janvier 2026</i></div>
+      <ul>
+        <li>Développement d'applications métier (Symfony, Laravel, React), dont plusieurs en tant que développeur principal,</li>
+        <li>Accompagnement de l'équipe de développement sur les choix techniques et les bonnes pratiques,</li>
+        <li>Mise en place d'outils d'IA pour l'équipe (Claude Code, skills, serveurs MCP),</li>
+        <li>Développement de sites WordPress avec des thèmes faits sur mesure,</li>
+        <li>Estimation des temps de développement,</li>
+        <li>Échanges avec les clients sur certains projets</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <h3>Développeur Full-Stack</h3>
+      <div class="meta">Casus Belli (groupe AsUWish), puis Agence Cardinal · <i>Janvier 2022 – décembre 2025</i></div>
+      <ul>
+        <li>Développement d'applications web (Laravel, Symfony, React),</li>
+        <li>Développement de sites WordPress,</li>
+        <li>Estimation des temps de développement,</li>
+        <li>Échanges avec les clients pour les points techniques,</li>
+        <li>Formation des clients aux outils mis en place</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <h3>Jury de titres professionnels</h3>
+      <div class="meta">Créative, MyDigitalSchool, AFPA du Havre · <i>Depuis juin 2023</i></div>
+      <p>Jury pour les titres Développeur Web et Web Mobile (DWWM) et Concepteur Développeur d'Applications (CDA).</p>
+    </div>
+
+    <div class="item">
+      <h3>Chargé d'enseignement en TP (vacataire)</h3>
+      <div class="meta">Université de Caen · <i>Depuis octobre 2020</i></div>
+      <ul>
+        <li>Licence 3, bases de la programmation côté serveur avec PHP, puis programmation d'applications web avancées,</li>
+        <li>Licence 1, bases de la programmation web côté client avec JavaScript</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <h3>Développeur web</h3>
+      <div class="meta">Agence Highfive, Caen · <i>Juin 2013 – janvier 2022</i></div>
+      <ul>
+        <li>Stage de fin de licence, puis Master en alternance, puis CDI,</li>
+        <li>Développement d'applications web et de sites internet,</li>
+        <li>Estimation des temps de développement,</li>
+        <li>Échanges en direct avec les clients pour les demandes et évolutions,</li>
+        <li>Formation des clients aux outils mis en place</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <h3>Stage développement web</h3>
+      <div class="meta">La Panacée des Plantes, Agen · <i>Avril – août 2012</i></div>
+    </div>
+
+    <h2>Formation</h2>
+
+    <div class="item">
+      <h3>Master Document numérique en réseau : ingénierie de l'internet (DNR2i)</h3>
+      <div class="meta">Université de Caen · <i>2015</i></div>
+    </div>
+    <div class="item">
+      <h3>Licence professionnelle ATC Webmaster, parcours développement</h3>
+      <div class="meta">Université de Caen · <i>2013</i></div>
+    </div>
+    <div class="item">
+      <h3>DUT Informatique</h3>
+      <div class="meta">IUT de Caen · <i>2012</i></div>
+    </div>
+    <p class="more">Plus de détails sur mes projets : <a href="https://dev-matthieu.github.io/">dev-matthieu.github.io</a></p>
+  </main>
+</div>
+</body>
+</html>
