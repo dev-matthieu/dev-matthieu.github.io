@@ -20,3 +20,28 @@ $body-link-color: #1D7874;
 .main-content a {
   text-decoration: underline;
 }
+
+// Sections principales
+.main-content h2 {
+  margin-top: 3rem;
+  padding-bottom: .3rem;
+  border-bottom: 2px solid $header-bg-color-secondary;
+}
+
+// Fiches projets : filet coloré à gauche, séparateur sous le titre masqué
+.main-content h4 {
+  margin-top: 2.5rem;
+  padding-left: .75rem;
+  border-left: 4px solid $header-bg-color-secondary;
+}
+.main-content h2 + hr,
+.main-content h4 + hr {
+  display: none;
+}
+
+// Agence entre parenthèses, plus discrète
+.main-content h4 em {
+  color: $body-text-color;
+  font-weight: 400;
+  font-size: .85em;
+}
