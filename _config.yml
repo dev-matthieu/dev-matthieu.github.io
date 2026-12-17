@@ -4,3 +4,4 @@ description: Développeur web
 exclude:
   - Makefile
   - cv-matthieu-bart-complet.pdf
+  - cv.html
