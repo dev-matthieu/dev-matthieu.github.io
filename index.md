@@ -18,7 +18,7 @@ Depuis 2020, parallèlement à mon poste, j'encadre des TPs à raison d'une demi
 - En Licence 3 au premier semestre, pour les cours "Bases de la programmation côté serveur avec le langage PHP" puis "Programmation d’applications web avancées" plus récemment,
 - En Licence 1 au second semestre, pour les cours de "Bases de la programmation web côté client avec le langage JavaScript".
 
-Depuis juin 2023, je suis également jury habilité pour les titres professionnels Développeur Web et Web Mobile (DWWM) et Concepteur Développeur d'Applications (CDA), auprès d'organismes de formation comme Créative, MyDigitalSchool ou l'AFPA du Havre.
+Depuis juin 2023, je suis également jury habilité pour les titres professionnels Développeur Web et Web Mobile (DWWM) et Concepteur Développeur d'Applications (CDA), auprès d'organismes de formation comme Créative Tech School ou MyDigitalSchool.
 
 ## Compétences {#competences}
 ---
@@ -26,6 +26,7 @@ Depuis juin 2023, je suis également jury habilité pour les titres professionne
 - **Back** : PHP, Symfony, Laravel, SQL
 - **Front** : React, TypeScript, JavaScript, Twig, HTML, CSS / Sass
 - **CMS** : WordPress (Bedrock, Timber, ACF, WooCommerce), Drupal
+- **IA** : Développement assisté par IA (Claude Code, skills)
 - **Outils** : Git, PhpStorm
 
 ## Projets {#projets}
